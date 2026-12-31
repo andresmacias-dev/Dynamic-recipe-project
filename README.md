@@ -2,7 +2,7 @@
 
 A colorful, photo-led food magazine built from Andres Macias’s original recipe coursework. Explore crockpot chili, chicken with broccoli and a fried chicken sandwich; adjust ingredient quantities, follow collapsible steps and print a clean kitchen copy.
 
-[Open the free live demo](https://grimsyntaxcloud.github.io/Dynamic-recipe-project/)
+[Open the free live demo](https://andresmacias-dev.github.io/Dynamic-recipe-project/)
 
 ## What it does
 
